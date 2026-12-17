@@ -1,0 +1,12 @@
+{
+  "name": "cv",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --open",
+    "pdf": "./build-pdf.sh"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4"
+  }
+}
