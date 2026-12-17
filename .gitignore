@@ -2,3 +2,5 @@ source/
 out/
 node_modules/
 REVIEW.md
+.DS_Store
+.claude/scheduled_tasks.lock
