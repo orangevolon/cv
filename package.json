@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --open",
+    "html": "node --input-type=module -e 'import { renderHTML } from \"./render-html.js\"; process.stdout.write(renderHTML({ base: \"../\" }));'",
     "pdf": "./build-pdf.sh"
   },
   "devDependencies": {

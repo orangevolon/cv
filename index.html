@@ -1,132 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Amir Alami — Software Engineer, AI Agents &amp; Platforms</title>
-  <meta name="description" content="CV of Amir Alami, software engineer in Berlin focused on AI platforms and product engineering.">
+  <base href="./">
+  <!-- CV metadata -->
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main class="page">
-    <header class="masthead">
-      <img class="photo" src="assets/photo.jpg" alt="Portrait of Amir Alami" width="180" height="180">
-      <div>
-        <h1>Amir Alami</h1>
-        <p class="headline">Software Engineer, AI Agents &amp; Platforms</p>
-        <ul class="contact">
-          <li><a href="mailto:amir.alami.1989@gmail.com">amir.alami.1989@gmail.com</a></li>
-          <li><a href="tel:+4915773659839">+49 157 73659839</a></li>
-          <li>Berlin, Germany</li>
-        </ul>
-        <ul class="contact">
-          <li><a href="https://www.linkedin.com/in/amiralami">linkedin.com/in/amiralami</a></li>
-          <li><a href="https://github.com/orangevolon">github.com/orangevolon</a></li>
-        </ul>
-      </div>
-    </header>
-
-    <section>
-      <h2>Summary</h2>
-      <p>
-        Product-minded software engineer with 11 years of experience. At AWS I build AI agents for design prototyping; at Shopify I shipped a repeat-purchase feature that increased gross merchandise volume. Previously Staff Engineer at Delivery Hero.
-      </p>
-    </section>
-
-    <section>
-      <h2>Experience</h2>
-
-      <article class="role">
-        <header class="role-header">
-          <div class="role-title"><h3>Software Engineer</h3><p class="company">Amazon Web Services</p></div>
-          <p class="meta">Jul 2024 – Present · Berlin</p>
-        </header>
-        <ul>
-          <li>Built agent-harness features on Amazon Bedrock AgentCore for a generative AI design prototyping platform used across Amazon.</li>
-          <li>Led an onboarding agent (custom compiler, shipped as Claude Code and Kiro plugins) that brings teams’ design systems to the tool in <strong>hours instead of weeks</strong>; they now drive <strong>~30% of traffic</strong>.</li>
-          <li>Built the LLM evals that gate releases in CI, scoring output against reference designs to maintain quality through model upgrades.</li>
-          <li>Led a LangGraph UX review agent that checks prototypes against design-system guidelines, now reviewing <strong>~10% of all prototypes</strong>.</li>
-          <li>Rebuilt the backend into a production AWS service using CDK, cutting p99 latency by <strong>roughly three quarters</strong>, improving test coverage, and opening it to other AWS teams.</li>
-        </ul>
-        <p class="tags">Bedrock AgentCore · MCP · LangGraph · Agentic retrieval · LLM evals · Observability · AWS CDK</p>
-      </article>
-
-      <article class="role">
-        <header class="role-header">
-          <div class="role-title"><h3>Staff Software Engineer</h3><p class="company">Delivery Hero</p></div>
-          <p class="meta">Jun 2023 – Jul 2024 · Berlin</p>
-        </header>
-        <ul>
-          <li>Led engineering teams working in React and Angular to build and adopt a shared micro-frontend platform.</li>
-          <li>Designed the platform for backward compatibility so <strong>all existing sub-applications</strong> could run without migration work from their teams, avoiding a lengthy rewrite.</li>
-          <li>Unified restaurant operations into one platform, replacing two products that forced restaurants to switch tools and risked lost orders at rush hour.</li>
-        </ul>
-        <p class="tags">Platform engineering · Technical leadership · Micro-frontends</p>
-      </article>
-
-      <article class="role">
-        <header class="role-header">
-          <div class="role-title"><h3>Senior Software Engineer</h3><p class="company">Shopify</p></div>
-          <p class="meta">May 2022 – Jun 2023 · Berlin (Remote)</p>
-        </header>
-        <ul>
-          <li>Built “Buy Again” in the Shop app, making it easier for customers to reorder and contributing to <strong>higher gross merchandise volume</strong>.</li>
-          <li>Shipped it end to end in <strong>two weeks</strong> for a hard Black Friday deadline, A/B tested before rollout.</li>
-        </ul>
-        <p class="tags">React Native · GraphQL · Feature experiments</p>
-      </article>
-
-      <article class="role">
-        <header class="role-header">
-          <div class="role-title"><h3>Senior Software Engineer</h3><p class="company">Delivery Hero</p></div>
-          <p class="meta">Dec 2020 – May 2022 · Berlin</p>
-        </header>
-      </article>
-
-      <article class="role">
-        <header class="role-header">
-          <div class="role-title"><h3>Software Engineer</h3><p class="company">TrainEffective</p></div>
-          <p class="meta">May 2019 – Dec 2020 · Remote</p>
-        </header>
-      </article>
-
-      <article class="role">
-        <header class="role-header">
-          <div class="role-title"><h3>Software Engineer</h3><p class="company">IranTalent</p></div>
-          <p class="meta">May 2018 – May 2019 · Tehran</p>
-        </header>
-      </article>
-
-      <article class="role">
-        <header class="role-header">
-          <div class="role-title"><h3>Software Engineer</h3><p class="company">Afradid Irsa</p></div>
-          <p class="meta">Sep 2015 – May 2018 · Tehran</p>
-        </header>
-      </article>
-
-      <article class="role">
-        <header class="role-header">
-          <div class="role-title"><h3>Freelance Developer</h3></div>
-          <p class="meta">2008 – Sep 2015 · Tehran</p>
-        </header>
-      </article>
-    </section>
-
-    <section>
-      <h2>Skills &amp; Background</h2>
-      <dl class="skills">
-        <dt>AI engineering</dt>
-        <dd>Bedrock AgentCore, MCP, LangGraph, agentic retrieval, LLM evals, Claude&nbsp;Code&nbsp;&amp;&nbsp;Kiro</dd>
-        <dt>Platform &amp; cloud</dt>
-        <dd>AWS (CDK, DynamoDB, CloudWatch), GitHub Actions CI/CD, <span class="no-wrap">micro-frontends</span></dd>
-        <dt>Core stack</dt>
-        <dd>TypeScript, React, React Native, GraphQL, Smithy, design systems</dd>
-        <dt>Languages</dt>
-        <dd>English (near-native), German (C1)</dd>
-        <dt>Education</dt>
-        <dd>B.Sc. Electrical Engineering, University of Tabriz</dd>
-      </dl>
-    </section>
-  </main>
+  <!-- CV content -->
 </body>
 </html>

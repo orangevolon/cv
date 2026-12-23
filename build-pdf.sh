@@ -8,7 +8,9 @@ readonly OUTPUT_FILE="$OUTPUT_DIR/Amir-Alami-CV.pdf"
 
 mkdir -p "$OUTPUT_DIR"
 
+(cd "$PROJECT_DIR" && npm run --silent html) > "$OUTPUT_DIR/index.html"
+
 "$CHROME" --headless --disable-gpu --no-pdf-header-footer \
-  --print-to-pdf="$OUTPUT_FILE" "file://$PROJECT_DIR/index.html"
+  --print-to-pdf="$OUTPUT_FILE" "file://$OUTPUT_DIR/index.html"
 
 echo "Built $OUTPUT_FILE"

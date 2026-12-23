@@ -1,0 +1,89 @@
+{
+  "name": "Amir Alami",
+  "headline": "Software Engineer, AI Agents & Platforms",
+  "description": "CV of Amir Alami, software engineer in Berlin focused on AI platforms and product engineering.",
+  "location": "Berlin, Germany",
+  "photo": "assets/photo.jpg",
+  "email": "amir.alami.1989@gmail.com",
+  "phone": { "display": "+49 157 73659839", "number": "+4915773659839" },
+  "links": [
+    { "label": "linkedin.com/in/amiralami", "url": "https://www.linkedin.com/in/amiralami" },
+    { "label": "github.com/orangevolon", "url": "https://github.com/orangevolon" }
+  ],
+  "summary": "Product-minded software engineer with 11 years of experience. At AWS I build AI agents for design prototyping; at Shopify I shipped a repeat-purchase feature that increased gross merchandise volume. Previously Staff Engineer at Delivery Hero.",
+  "experience": [
+    {
+      "title": "Software Engineer",
+      "company": "Amazon Web Services",
+      "period": "Jul 2024 – Present",
+      "location": "Berlin",
+      "highlights": [
+        ["Built agent-harness features on Amazon Bedrock AgentCore for a generative AI design prototyping platform used across Amazon."],
+        ["Led an onboarding agent (custom compiler, shipped as Claude Code and Kiro plugins) that brings teams’ design systems to the tool in ", { "strong": "hours instead of weeks" }, "; they now drive ", { "strong": "~30% of traffic" }, "."],
+        ["Built the LLM evals that gate releases in CI, scoring output against reference designs to maintain quality through model upgrades."],
+        ["Led a LangGraph UX review agent that checks prototypes against design-system guidelines, now reviewing ", { "strong": "~10% of all prototypes" }, "."],
+        ["Rebuilt the backend into a production AWS service using CDK, cutting p99 latency by ", { "strong": "roughly three quarters" }, ", improving test coverage, and opening it to other AWS teams."]
+      ],
+      "skills": ["Bedrock AgentCore", "MCP", "LangGraph", "Agentic retrieval", "LLM evals", "Observability", "AWS CDK"]
+    },
+    {
+      "title": "Staff Software Engineer",
+      "company": "Delivery Hero",
+      "period": "Jun 2023 – Jul 2024",
+      "location": "Berlin",
+      "highlights": [
+        ["Led engineering teams working in React and Angular to build and adopt a shared micro-frontend platform."],
+        ["Designed the platform for backward compatibility so ", { "strong": "all existing sub-applications" }, " could run without migration work from their teams, avoiding a lengthy rewrite."],
+        ["Unified restaurant operations into one platform, replacing two products that forced restaurants to switch tools and risked lost orders at rush hour."]
+      ],
+      "skills": ["Platform engineering", "Technical leadership", "Micro-frontends"]
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "Shopify",
+      "period": "May 2022 – Jun 2023",
+      "location": "Berlin (Remote)",
+      "highlights": [
+        ["Built “Buy Again” in the Shop app, making it easier for customers to reorder and contributing to ", { "strong": "higher gross merchandise volume" }, "."],
+        ["Shipped it end to end in ", { "strong": "two weeks" }, " for a hard Black Friday deadline, A/B tested before rollout."]
+      ],
+      "skills": ["React Native", "GraphQL", "Feature experiments"]
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "Delivery Hero",
+      "period": "Dec 2020 – May 2022",
+      "location": "Berlin"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "TrainEffective",
+      "period": "May 2019 – Dec 2020",
+      "location": "Remote"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "IranTalent",
+      "period": "May 2018 – May 2019",
+      "location": "Tehran"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Afradid Irsa",
+      "period": "Sep 2015 – May 2018",
+      "location": "Tehran"
+    },
+    {
+      "title": "Freelance Developer",
+      "period": "2008 – Sep 2015",
+      "location": "Tehran"
+    }
+  ],
+  "background": [
+    { "label": "AI engineering", "value": "Bedrock AgentCore, MCP, LangGraph, agentic retrieval, LLM evals, Claude Code & Kiro" },
+    { "label": "Platform & cloud", "value": "AWS (CDK, DynamoDB, CloudWatch), GitHub Actions CI/CD, micro-frontends" },
+    { "label": "Core stack", "value": "TypeScript, React, React Native, GraphQL, Smithy, design systems" },
+    { "label": "Languages", "value": "English (near-native), German (C1)" },
+    { "label": "Education", "value": "B.Sc. Electrical Engineering, University of Tabriz" }
+  ]
+}

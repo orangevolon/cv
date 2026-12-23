@@ -196,10 +196,6 @@ h3 {
   font-weight: 500;
 }
 
-.no-wrap {
-  white-space: nowrap;
-}
-
 @media print {
   body {
     background: none;
