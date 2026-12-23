@@ -15,6 +15,7 @@
     {
       "title": "Software Engineer",
       "company": "Amazon Web Services",
+      "brief": "Build AI agents for a design prototyping platform used across Amazon.",
       "period": "Jul 2024 – Present",
       "location": "Berlin",
       "highlights": [
@@ -29,6 +30,7 @@
     {
       "title": "Staff Software Engineer",
       "company": "Delivery Hero",
+      "brief": "Led a shared micro-frontend platform that unified restaurant operations.",
       "period": "Jun 2023 – Jul 2024",
       "location": "Berlin",
       "highlights": [
@@ -41,6 +43,7 @@
     {
       "title": "Senior Software Engineer",
       "company": "Shopify",
+      "brief": "Built and shipped “Buy Again” in the Shop app.",
       "period": "May 2022 – Jun 2023",
       "location": "Berlin (Remote)",
       "highlights": [
@@ -52,29 +55,34 @@
     {
       "title": "Senior Software Engineer",
       "company": "Delivery Hero",
+      "brief": "Led a migration to micro-frontends that other teams went on to adopt.",
       "period": "Dec 2020 – May 2022",
       "location": "Berlin"
     },
     {
       "title": "Software Engineer",
       "company": "TrainEffective",
+      "brief": "Led development at a London startup using React, React Native, and Firebase.",
       "period": "May 2019 – Dec 2020",
       "location": "Remote"
     },
     {
       "title": "Software Engineer",
       "company": "IranTalent",
+      "brief": "Worked with designers on the company’s design system.",
       "period": "May 2018 – May 2019",
       "location": "Tehran"
     },
     {
       "title": "Software Engineer",
       "company": "Afradid Irsa",
+      "brief": "Migrated a video streaming frontend from jQuery to Vue.js.",
       "period": "Sep 2015 – May 2018",
       "location": "Tehran"
     },
     {
       "title": "Freelance Developer",
+      "brief": "Built commercial websites with ASP.NET, C#, HTML, and CSS.",
       "period": "2008 – Sep 2015",
       "location": "Tehran"
     }
